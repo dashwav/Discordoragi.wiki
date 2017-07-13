@@ -56,4 +56,3 @@ The original reddit bot was created by [Nihilate](https://github.com/Nihilate), 
 ### **How was it made?**  
 /u/Roboragi is currently written in Python, using [discord.py](https://discordpy.readthedocs.io/en/latest/) to connect to Discord. It uses PostgreSQL for its database needs and utilises APIs from [MAL](http://myanimelist.net/), [Hummingbird](https://hummingbird.me) and [Anilist](https://anilist.co). It's being hosted on a Raspberry Pi 3 that's sitting above my desk.
 
-Most of this wiki was copied from the wiki over at reddit.com/r/roboragi credit to Nihilate
