@@ -1,0 +1,1 @@
+Most of this wiki was copied from the wiki over at reddit.com/r/roboragi credit to Nihilate
