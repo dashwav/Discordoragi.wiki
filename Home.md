@@ -1,7 +1,7 @@
 ## Welcome!
 
 ### **What does the bot do?**
-Whether you're recommending someone watch Boku no Pico, participating in waifu wars or discussing the best bathing scenes of the season, it's useful to be able to link an anime or manga series without having to head across to MAL, search for it and hyperlink it. /u/Roboragi takes away some of the pain - when you call it using a specific tag, it'll look up your request for you and post details like links to MAL/Hummingbird/Anilist, descriptions and the airtime of the next episode (if the series is still airing).
+Whether you're recommending someone watch Boku no Pico, participating in waifu wars or discussing the best bathing scenes of the season, it's useful to be able to link an anime or manga series without having to head across to MAL, search for it and hyperlink it. Discordoragi takes away some of the pain - when you call it using a specific tag, it'll look up your request for you and post details like links to MAL/Hummingbird/Anilist, descriptions and the airtime of the next episode (if the series is still airing).
 
 ### **How do I use it?**  
 You can call the bot by using specific tags on one of the active servers. Anime can be called using {curly braces} and manga can be called using <pointy braces> and light novels can be called using reverse square brace ]light novels[ (e.g. {Nisekoi} or <Berserk> or ]Utsuro no Hako to Zero no Maria[). {Single} <braces> ]will[ give you a normal set of information while {{double}} <<braces>> ]]will[[ give you expanded information.
