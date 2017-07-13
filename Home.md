@@ -43,7 +43,7 @@ There are also a number of "official" synonyms which are supported by the databa
 [Right here](https://github.com/dashwav/Discordoragi/issues). Please use an appropriate tag.
 
 ### **MAL/Hummingbird/Anilist are shit, why don't you have X?**  
-The sites I've included all have reasonably easy to use APIs, which make it easy for me to collect and process their data (MAL's XML can jump off a cliff though). If there's enough demand for a specific site (and there's a reasonably quick/easy way to get the data) I'm happy to add it. Make a suggestion over [here](http://www.reddit.com/r/Roboragi).
+The sites I've included all have reasonably easy to use APIs, which make it easy for me to collect and process their data (MAL's XML can jump off a cliff though). If there's enough demand for a specific site (and there's a reasonably quick/easy way to get the data) I'm happy to add it. Make a suggestion over [here](https://github.com/dashwav/Discordoragi/issues).
 
 ### **How does it work?**  
 /u/Roboragi is constantly looking through a stream of messages on the server. Once it detects that you've {called it} (or <called it>), it takes what you've put between the brackets and uses it to search various anime databases for your request. Assuming it finds something, it collates that data into a comment, adds the comment to its "already done" pile, tracks the requests it's fulfilled (along with the requester, the subreddit it was in etc.) and creates a comment - all within about 4 seconds.
