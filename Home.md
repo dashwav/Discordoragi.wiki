@@ -52,7 +52,7 @@ The sites I've included all have reasonably easy to use APIs, which make it easy
 Coming Soon™
 
 ### **Who made it?**  
-The original reddit bot was created by [Nihilate](https://github.com/Nihilate), then [jwolff52](https://github.com/jwolff52) ported it to discord, I (dashwav) have since picked up more active development on it and have brushed up on the . 
+The original reddit bot was created by [Nihilate](https://github.com/Nihilate), then [jwolff52](https://github.com/jwolff52) ported it to discord, I (dashwav) have since picked up more active development on it and have brought it up to modern discord bot standards. 
 ### **How was it made?**  
 /u/Roboragi is currently written in Python, using [discord.py](https://discordpy.readthedocs.io/en/latest/) to connect to Discord. It uses PostgreSQL for its database needs and utilises APIs from [MAL](http://myanimelist.net/), [Hummingbird](https://hummingbird.me) and [Anilist](https://anilist.co). It's being hosted on a Raspberry Pi 3 that's sitting above my desk.
 
