@@ -4,7 +4,7 @@
 Whether you're recommending someone watch Boku no Pico, participating in waifu wars or discussing the best bathing scenes of the season, it's useful to be able to link an anime or manga series without having to head across to MAL, search for it and hyperlink it. Discordoragi takes away some of the pain - when you call it using a specific tag, it'll look up your request for you and post details like links to MAL/Hummingbird/Anilist, descriptions and the airtime of the next episode (if the series is still airing).
 
 ### **How do I use it?**  
-You can call the bot by using specific tags on one of the active servers. Anime can be called using {curly braces} and manga can be called using <pointy braces> and light novels can be called using reverse square brace ]light novels[ (e.g. {Nisekoi} or <Berserk> or ]Utsuro no Hako to Zero no Maria[). {Single} <braces> ]will[ give you a normal set of information while {{double}} <<braces>> ]]will[[ give you expanded information.
+You can call the bot by using specific tags on one of the active servers. Anime can be called using {curly braces} and manga can be called using <pointy braces> and light novels can be called using reverse square brace ]light novels[ (e.g. {Nisekoi} or <Berserk> or ]Utsuro no Hako to Zero no Maria[). {Single} <braces> ]will[ give you a normal set of information while {{double}} <<braces>> ]]will[[ give you expanded information. Examples of these requests can be found [here](https://github.com/dashwav/Discordoragi/wiki/Example-Output)
 
 But wait, there's more! There's a special request you can make which gives you a bunch of really cool statistics, including things like the total number of requests made, the top requesters on the subreddit in question and the standard deviation for all request (well, I think the stats are cool at any rate...). To make a stats request, just use any of the braces and the string "!stats" (e.g. {{!stats}} or <!stats>).
 
@@ -16,7 +16,8 @@ As a summary:
 - <<manganame>> will make an expanded request for an manga series  
 - ]lightnovel[ will make a normal request for a light novel series  
 - ]]lightnovel[[ will make an expanded request for a light novel series  
-- Any set of braces + !stats will give you a post that has a bunch of cool statistics in it
+- Any set of braces + !stats will give you a post that has a bunch of cool statistics in it (you can also mention a user to get stats for that specific user)
+- Any set of braces + !sstats will give you a post that has a bunch of cool statistics for the specific server
 
 If you want to find a manga with a specific author (since some manga series' have very similar names), use the author search feature:
 
@@ -25,7 +26,6 @@ If you want to find a manga with a specific author (since some manga series' hav
 Based on the amount of clutter Roboragi will generate, the size of its reply will scale as well:
 
 - Having more than one expanded request in a post will turn them all into normal requests.  
-- Having 10 or more requests will just generate the links and not any other information  (like genres or episode numbers).
 
 ### **Synonyms**
 
