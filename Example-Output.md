@@ -1,4 +1,4 @@
-### Example outputs
+#### Example outputs
 
 ## Standard Anime Request
 ![Best Girl: Senjougahara](http://i.imgur.com/RF2Ywhu.png)
