@@ -27,7 +27,10 @@ If you want to find a manga with a specific author (since some manga series' hav
 
 Based on the amount of clutter Roboragi will generate, the size of its reply will scale as well:
 
-- Having more than one expanded request in a post will turn them all into normal requests.  
+- Having more than one expanded request in a post will turn them all into normal requests. 
+
+### **Server Admin Commands** 
+So far there is only one <!command toggleExpanded> which will allow you to either have expanded requests allowed, or disallow them (so that discordoragi doesn't fill up the entire chat with one or two messages) default is allowed.
 
 ### **Synonyms**
 
