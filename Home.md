@@ -8,6 +8,8 @@ You can call the bot by using specific tags on one of the active servers. Anime 
 
 But wait, there's more! There's a special request you can make which gives you a bunch of really cool statistics, including things like the total number of requests made, the top requesters on the subreddit in question and the standard deviation for all request (well, I think the stats are cool at any rate...). To make a stats request, just use any of the braces and the string "!stats" (e.g. {{!stats}} or <!stats>).
 
+Depending on load this takes around 3-10 seconds to reply back to you.
+
 As a summary:
 
 - {animename} will make a normal request for an anime series  
