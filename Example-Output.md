@@ -1,3 +1,5 @@
+## Server Admins and Mods w/ permission to 'Modify Server' can disallow expanded requests
+
 ## Standard Anime Request
 ![Best Girl: Senjougahara](http://i.imgur.com/RF2Ywhu.png)
 
