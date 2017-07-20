@@ -45,7 +45,7 @@ There are also a number of "official" synonyms which are supported by the databa
 - Anilist's API may have some trouble with unicode like ½ and v. 99% of the time it's fine.
 
 ### **Where can I report issues/suggest features I'd like to see?**  
-[Right here](https://github.com/dashwav/Discordoragi/issues). Please use an appropriate tag.
+[Right here](https://github.com/dashwav/Discordoragi/issues). Please use an appropriate tag. You can also come into the [discordoragi discord](https://discord.gg/SNv9yKs) for troubleshooting or any questions you have. There is a channel for testing the bot out as well to see if you would want it on your server.
 
 ### **MAL/Hummingbird/Anilist are shit, why don't you have X?**  
 The sites I've included all have reasonably easy to use APIs, which make it easy for me to collect and process their data (MAL's XML can jump off a cliff though). If there's enough demand for a specific site (and there's a reasonably quick/easy way to get the data) I'm happy to add it. Make a suggestion over [here](https://github.com/dashwav/Discordoragi/issues).
