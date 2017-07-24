@@ -22,10 +22,6 @@ As a summary:
 - Any set of braces + !sstats will give you a post that has a bunch of cool statistics for the specific server
 - Any set of braces + !help will give out info on how to use the bot
 
-If you want to find a manga with a specific author (since some manga series' have very similar names), use the author search feature:
-
-- <manganame>:(authorname) or <<manganame>>:(authorname)
-
 Based on the amount of clutter Roboragi will generate, the size of its reply will scale as well:
 
 - Having more than one expanded request in a post will turn them all into normal requests. 
