@@ -20,6 +20,7 @@ As a summary:
 - ]]lightnovel[[ will make an expanded request for a light novel series  
 - Any set of braces + !stats will give you a post that has a bunch of cool statistics in it (you can also mention a user to get stats for that specific user)
 - Any set of braces + !sstats will give you a post that has a bunch of cool statistics for the specific server
+- Any set of braces + !help will give out info on how to use the bot
 
 If you want to find a manga with a specific author (since some manga series' have very similar names), use the author search feature:
 
